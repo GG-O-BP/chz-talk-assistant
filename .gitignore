@@ -1,0 +1,21 @@
+# Rust/Cargo
+/target/
+**/*.rs.bk
+
+# Whisper models (large binary files)
+/models/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
